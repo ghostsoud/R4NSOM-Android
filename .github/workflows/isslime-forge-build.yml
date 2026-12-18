@@ -1,0 +1,33 @@
+name: Build IsSlime Forge
+on:
+  push:
+    branches: [isslime-forge-build]
+    paths:
+      - 'isslime-forge-1.21.11/**'
+      - '.github/workflows/isslime-forge-build.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Build Forge mod
+        working-directory: isslime-forge-1.21.11
+        run: |
+          gradle --version
+          gradle build --no-daemon --stacktrace
+      - name: Upload mod JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: isslime-forge-1.21.11
+          path: |
+            isslime-forge-1.21.11/build/libs/*.jar
+            !isslime-forge-1.21.11/build/libs/*-sources.jar
+          if-no-files-found: error
+          retention-days: 14
