@@ -1,0 +1,16 @@
+{
+  "message.isslime.chunk_info": "You are in chunk [%d, %d].",
+  "message.isslime.is_slime_chunk": "This chunk is §aa Slime Chunk!",
+  "message.isslime.not_slime_chunk": "This chunk is §cNOT a Slime Chunk.",
+  "message.isslime.unable_to_seed": "Unable to retrieve the world seed.",
+  "message.isslime.tracker.enabled": "Slime Tracker: §aEnabled",
+  "message.isslime.tracker.disabled": "Slime Tracker: §cDisabled",
+  "message.isslime.render.enabled": "Slime Chunk Tracker: §aEnabled",
+  "message.isslime.render.disabled": "Slime Chunk Tracker: §cDisabled",
+  "message.isslime.help.header": "§aSlime Chunk Spawn Conditions:",
+  "message.isslime.help.height": "§7- §fHeight: §eY below 40§f.",
+  "message.isslime.help.light": "§7- §fLight level: §e7 or lower§f.",
+  "message.isslime.help.torch": "§7  §8(Torches emit level 15, which blocks slime spawning.)",
+  "message.isslime.help.chance": "§7- §fSpawn chance: §e10%§f even with all conditions met.",
+  "message.isslime.help.summary": "§6Summary: §fHeight, light ≤ 7, and a bit of luck!"
+}
