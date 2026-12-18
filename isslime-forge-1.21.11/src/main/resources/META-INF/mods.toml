@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="CC0-1.0"
+[[mods]]
+modId="isslime"
+version="1.2.0-forge"
+displayName="Slime Chunk Tracker"
+authors="Metabyte; Forge port"
+description='''Displays slime chunks around the player, adds the current chunk status to the F3 debug screen, and tracks slime spawns.'''
+[[dependencies.isslime]]
+modId="forge"
+mandatory=true
+versionRange="[61.2.5,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.isslime]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,1.22)"
+ordering="NONE"
+side="BOTH"
