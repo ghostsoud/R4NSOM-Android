@@ -35,7 +35,7 @@ public final class ModCommands {
     }
     private static int showHelp() {
         Minecraft mc=Minecraft.getInstance();
-        if(mc.player!=null) for(String key:new String[]{"header","height","light","torch","chance","summary"}) mc.player.sendSystemMessage(Component.translatable("message.isslime.help."+key));
+        if(mc.player!=null) for(String key:new String[]{"header","height","light","torch","chance","summary"}) mc.player.displayClientMessage(Component.translatable("message.isslime.help."+key), false);
         return Command.SINGLE_SUCCESS;
     }
     private static int toggleTracker() {
