@@ -21,7 +21,27 @@ public final class ModCommands {
             .executes(ctx -> checkCurrentChunk())
             .then(Commands.literal("help").executes(ctx -> showHelp()))
             .then(Commands.literal("tracker").executes(ctx -> toggleTracker()))
-            .then(Commands.literal("show").executes(ctx -> toggleRender())));
+            .then(Commands.literal("show").executes(ctx -> toggleRender()))
+            .then(Commands.literal("found").executes(ctx -> showFound()))
+            .then(Commands.literal("clear").executes(ctx -> clearFound())));
+    }
+    private static int showFound() {
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.player == null) return 0;
+        var found = SlimeSpawnTracker.getFoundChunks();
+        mc.player.displayClientMessage(Component.literal("§e[isslime] Подтверждённых чанков: " + found.size()), false);
+        for (long packed : found) {
+            ChunkPos pos = new ChunkPos(packed);
+            mc.player.displayClientMessage(Component.literal("§aЧанк X=" + pos.x + " Z=" + pos.z), false);
+        }
+        if (found.isEmpty()) mc.player.displayClientMessage(Component.literal("§7Пока слизни не встречались при включённом трекере."), false);
+        return Command.SINGLE_SUCCESS;
+    }
+    private static int clearFound() {
+        SlimeSpawnTracker.clearFoundChunks();
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.player != null) mc.player.displayClientMessage(Component.literal("§e[isslime] Список очищен."), false);
+        return Command.SINGLE_SUCCESS;
     }
     private static int checkCurrentChunk() {
         Minecraft mc=Minecraft.getInstance();
