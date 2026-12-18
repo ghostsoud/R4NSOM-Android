@@ -1,0 +1,16 @@
+{
+  "message.isslime.chunk_info": "Вы находитесь в чанке [%d, %d].",
+  "message.isslime.is_slime_chunk": "Этот чанк является §aСлайм-чанком!",
+  "message.isslime.not_slime_chunk": "Этот чанк §cне является Слайм-чанком.",
+  "message.isslime.unable_to_seed": "Невозможно получить сид мира.",
+  "message.isslime.tracker.enabled": "Трекер слаймов: §aВключен",
+  "message.isslime.tracker.disabled": "Трекер слаймов: §cВыключен",
+  "message.isslime.render.enabled": "Трекер слайм-чанков: §aВключен",
+  "message.isslime.render.disabled": "Трекер слайм-чанков: §cВыключен",
+  "message.isslime.help.header": "§aУсловия спавна слаймов в слайм-чанках:",
+  "message.isslime.help.height": "§7- §fВысота: §eY ниже 40§f.",
+  "message.isslime.help.light": "§7- §fОсвещение: §eуровень света 7 или ниже§f.",
+  "message.isslime.help.torch": "§7  §8(Факел даёт 15, поэтому освещение блокирует спавн.)",
+  "message.isslime.help.chance": "§7- §fШанс спавна: §e10%§f даже при выполнении условий.",
+  "message.isslime.help.summary": "§6Итог: §fВысота, свет ≤ 7, и немного удачи!"
+}
