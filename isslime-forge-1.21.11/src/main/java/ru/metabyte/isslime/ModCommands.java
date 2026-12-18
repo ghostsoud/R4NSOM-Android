@@ -7,7 +7,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.RegisterClientCommandsEvent;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.eventbus.api.listener.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
 @Mod.EventBusSubscriber(modid=SlimeChunkTracker.MOD_ID, value=Dist.CLIENT, bus=Mod.EventBusSubscriber.Bus.FORGE)
@@ -35,7 +35,7 @@ public final class ModCommands {
     }
     private static int showHelp() {
         Minecraft mc=Minecraft.getInstance();
-        if(mc.player!=null) for(String key:new String[]{"header","height","light","torch","chance","summary"}) mc.player.displayClientMessage(Component.translatable("message.isslime.help."+key), false);
+        if(mc.player!=null) for(String key:new String[]{"header","height","light","torch","chance","summary"}) mc.player.displayClientMessage(Component.translatable("message.isslime.help."+key),false);
         return Command.SINGLE_SUCCESS;
     }
     private static int toggleTracker() {
