@@ -14,6 +14,6 @@ public final class DebugInfo {
         if(mc.player==null||mc.level==null)return;
         long seed=SeedManager.getWorldSeed(); if(seed==-1L)return;
         boolean slime=SlimeChunkChecker.isSlimeChunk(mc.player.chunkPosition(),seed);
-        if(event.getSide()==CustomizeGuiOverlayEvent.DebugText.Side.LEFT) event.getText().add(slime?"Slime Chunk: §aYES":"Slime Chunk: §cNO");
+        if(event.getSide()==CustomizeGuiOverlayEvent.DebugText.Side.Left) event.getText().add(slime?"Slime Chunk: §aYES":"Slime Chunk: §cNO");
     }
 }
