@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '25'
+          java-version: '21'
       - name: Build Forge mod
         working-directory: isslime-forge-1.21.11
         run: |
